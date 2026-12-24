@@ -28,7 +28,9 @@
     const linii = PRODUSE.filter(p => cos[p.id]);
     const total = linii.reduce((s, p) => s + p.pret * cos[p.id], 0);
     $('numar').textContent = linii.reduce((s, p) => s + cos[p.id], 0);
-    $('comanda').hidden = !linii.length;
+    $('comanda').hidden = $('bara-cos').hidden = !linii.length;
+    const sticle = linii.reduce((s, p) => s + cos[p.id], 0);
+    $('bara-nr').textContent = `${sticle === 1 ? 'O sticlă' : sticle + ' sticle'}, ${lei(total)}`;
     $('continut').innerHTML = linii.length
       ? linii.map(p => `<div class="linie"><b>${p.nume}</b><span>${lei(p.pret * cos[p.id])}</span>
           <div class="cant"><button type="button" data-id="${p.id}" data-pas="-1" aria-label="Scade: ${p.nume}">−</button><span>${cos[p.id]}</span><button type="button" data-id="${p.id}" data-pas="1" aria-label="Crește: ${p.nume}">+</button></div>
@@ -45,7 +47,10 @@
 
   $('lista').addEventListener('click', e => {
     const b = e.target.closest('[data-adauga]');
-    if (b) { schimba(b.dataset.adauga, 1); $('cos').showModal(); }
+    if (!b) return;
+    schimba(b.dataset.adauga, 1);
+    // Pe telefon, bara de jos arată coșul fără să acopere sticlele.
+    if (matchMedia('(min-width: 761px)').matches) $('cos').showModal();
   });
   $('continut').addEventListener('click', e => {
     const b = e.target.closest('[data-pas]');
@@ -55,7 +60,7 @@
     // Lista se redesenează, deci focusul trebuie pus la loc.
     ($('continut').querySelector(`[data-id="${id}"][data-pas="${pas}"]`) || $('inchide')).focus();
   });
-  $('deschide').addEventListener('click', () => { deseneaza(); $('cos').showModal(); });
+  for (const id of ['deschide', 'bara-cos']) $(id).addEventListener('click', () => $('cos').showModal());
   $('inchide').addEventListener('click', () => $('cos').close());
   $('cos').addEventListener('click', e => { if (e.target === $('cos')) $('cos').close(); });
 

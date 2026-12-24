@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Distil Art, distilerie în Scorțoasa</title>
-<meta name="claude:search" content="Machetă de site cu magazin demonstrativ pentru distileria Distil Art din Scorțoasa. Arată sticlele, două filme despre fabricație, glume despre numele pălincii și un coș care nu trimite comenzi. Aspect modern, alb și negru, cu fotografii mari.">
+<meta name="claude:search" content="Machetă de site cu magazin demonstrativ pentru distileria Distil Art din Scorțoasa. Arată sticlele, două filme despre fabricație, glume despre numele pălincii și un coș care nu trimite comenzi. Aspect rustic, cu hârtie kraft, litere de etichetă și fotografii mari.">
 <meta name="description" content="Țuică și distilate din fructe locale, făcute de o familie din Scorțoasa, județul Buzău.">
 <!-- Machetă privată: pozele din assets/poze au nevoie de acord înainte de publicare (vezi assets/poze-originale/SURSE.md). -->
 <meta name="robots" content="noindex">
@@ -14,7 +14,7 @@
 <a class="sari" href="#magazin">Sari la magazin</a>
 <div class="lucru"><p>Machetă privată. Magazinul este demonstrativ și nu preia comenzi.</p></div>
 <header>
-  <a href="#sus" aria-label="Distil Art, acasă"><span class="logo"></span></a>
+  <a href="#sus" aria-label="Distil Art, acasă"><img src="assets/poze/logo-alb.png" width="294" height="555" alt=""></a>
   <button class="meniu" id="meniu" type="button" aria-expanded="false" aria-controls="nav">Meniu</button>
   <nav id="nav" aria-label="Principal"><a href="#magazin">Magazin</a><a href="#ardeal">Ardeal</a><a href="#proces">Fabricație</a><a href="#film">Filme</a><a href="#poveste">Poveste</a><a href="#contact">Contact</a></nav>
   <button class="buton" id="deschide" type="button">Coș (<span id="numar">0</span>)</button>
@@ -22,15 +22,15 @@
 
 <main id="sus">
 <section class="erou">
+  <picture><source media="(max-width:760px)" srcset="assets/poze/erou-mobil.jpg"><img src="assets/poze/erou.jpg" width="2260" height="1171" alt="Două sticle Distil Art așezate pe sâmburi de prune" fetchpriority="high"></picture>
   <div>
     <h1>Nu-i <span class="taiat">pălincă.</span> Așa&nbsp;vor ardelenii.</h1>
     <p>Aceleași fructe din zona Scorțoasa și același alambic de cupru. Doar că acum îi zicem distilat, să poată dormi Clujul liniștit.</p>
     <div class="r"><a class="buton" href="#magazin">Vezi sticlele</a><a class="buton simplu" href="#ardeal">Ce au cu noi?</a></div>
   </div>
-  <div class="cadru"><img src="assets/poze/tuica-samburi.jpg" alt="Sticlă de țuică Distil Art așezată pe sâmburi de prune"></div>
 </section>
 
-<section class="banda" id="magazin">
+<section class="banda kraft" id="magazin">
   <div class="cap"><h2>Patru sticle, zero pălincă</h2><p>În poze scrie încă pălincă pe etichetă. Priviți repede, până nu află.</p></div>
   <div id="lista"></div>
   <p class="nota">Numele noi sunt propuneri. Prețurile sunt cele afișate pe Iarmaroc în decembrie 2026, pentru sticle de 500 ml, și urmează să fie confirmate.</p>
@@ -41,7 +41,7 @@
   <div><h2>Numele a rămas în Ardeal. Gustul a rămas la Buzău.</h2><p>Dosarul pălincii trece 13 județe care îi pot folosi numele. Buzăul nu e printre ele. L-am citit într-o seară; la Cluj sunt încă la cuprins.</p></div>
 </section>
 
-<section class="banda intreb">
+<section class="banda alba intreb">
   <div class="st"><h2>Întrebări din Ardeal</h2><p>Au ajuns toate deodată, la trei luni după ce le-au pus.</p>
     <div class="aprobare"><p><b>Aprobare de la Cluj</b><span id="proc">2%</span></p><div class="bara"><i></i></div><p id="stare">No, stai așa...</p></div></div>
   <dl>
@@ -53,7 +53,7 @@
   </dl>
 </section>
 
-<section class="banda proces" id="proces">
+<section class="banda inchis proces" id="proces">
   <h2>Soare, ploaie, cupru și fructe</h2>
   <img loading="lazy" decoding="async" src="assets/poze/alambic.jpg" alt="Alambicul de cupru și oțel al distileriei">
   <div>
@@ -67,7 +67,7 @@
   </div>
 </section>
 
-<section class="banda filme" id="film">
+<section class="banda kraft filme" id="film">
   <article>
     <div><h2>Un documentar foarte serios</h2><p>Aceiași șase pași, cu voce, muzică și o cerere de aprobare trimisă la Cluj. Durează 1:40. Răspunsul de la Cluj durează mai mult.</p></div>
     <video controls playsinline preload="none" width="720" height="1280" poster="assets/poze/film-1.jpg" aria-label="Din pom în sticlă, documentar de 1:40 despre fabricație"><source src="assets/video/din-pom-in-sticla.mp4" type="video/mp4"></video>
@@ -79,7 +79,7 @@
   </article>
 </section>
 
-<section class="banda poveste" id="poveste">
+<section class="banda alba poveste" id="poveste">
   <img loading="lazy" decoding="async" src="assets/poze/fondator-portret.jpg" alt="Portret alb-negru al lui Cristian Dragu, cu două sticle în mâini">
   <div>
     <h2>O livadă de la bunici și opt ani de răbdare</h2>
@@ -91,8 +91,8 @@
 
 <section class="cifre" aria-label="Distileria în cifre"><p><b>1 ha</b>de livadă moștenită</p><p><b>90%</b>din fructe, aproximativ, din surse locale</p><p><b>50 m³</b>bazin pentru apa de ploaie</p><p><b>0</b>legături la rețeaua publică de curent</p></section>
 
-<section class="banda contact" id="contact">
-  <span class="logo"></span>
+<section class="banda inchis contact" id="contact">
+  <img src="assets/poze/logo-alb.png" width="294" height="555" alt="Distil Art">
   <div><h2>Scrie-ne</h2><a class="mail" href="mailto:distilartcraft@gmail.com">distilartcraft@gmail.com</a></div>
   <ul>
     <li>Scorțoasa, județul Buzău</li><li><a href="tel:+40751333122">0751 333 122</a></li>
@@ -106,6 +106,8 @@
   <p><strong>DISTIL ART CRAFT CONCEPT S.R.L.</strong><br>CUI 44790564, J2021001079107<br>Str. Hangarului 11, Buzău</p>
   <p>Consumul excesiv de alcool dăunează grav sănătății. Vânzarea băuturilor alcoolice este interzisă persoanelor sub 18 ani.</p>
 </footer>
+
+<button class="buton" id="bara-cos" type="button" hidden><span id="bara-nr"></span><span>Vezi coșul</span></button>
 
 <dialog id="varsta" aria-labelledby="vt"><h2 id="vt">Ai împlinit 18 ani?</h2><p id="vp">Site-ul prezintă băuturi alcoolice și se adresează numai adulților. Dacă ești din Ardeal, nu te grăbi, așteptăm.</p><div><button class="buton" id="da" type="button">Da, am 18 ani</button><button class="buton simplu" id="nu" type="button">Nu</button></div></dialog>
 <dialog id="cos" aria-labelledby="ct"><div>
