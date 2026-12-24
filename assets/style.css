@@ -71,9 +71,12 @@ footer{background:var(--ink);color:#fff;padding:36px var(--g);display:grid;grid-
 .proces div img{width:100%;height:300px;object-fit:cover;object-position:50% 85%;margin-bottom:32px}
 
 .filme{display:grid;gap:clamp(56px,8vw,120px);background:#eceaf6}
-.filme article{display:grid;grid-template-columns:1fr auto;gap:36px 80px;align-items:center}
+.filme article{display:grid;grid-template-columns:1fr auto;gap:36px clamp(36px,6vw,80px);align-items:center}
 .filme p{font-size:20px;margin-top:22px;max-width:40ch}
-.filme video{display:block;height:min(82vh,820px);width:auto;max-width:100%;border-radius:18px;background:#0f0f11}
+.filme video{display:block;width:min(46vh,42vw,461px);height:auto;border-radius:18px;background:#0f0f11}
+
+.filme .invers{grid-template-columns:auto 1fr}.invers video{order:-1}
+.filme details{margin-top:24px;max-width:52ch}.filme summary{cursor:pointer;font-weight:650;padding:10px 0}.filme details li{padding:8px 0;border-top:1px solid #c9c5df;font-size:16px}
 
 .taiat{position:relative;white-space:nowrap}.taiat::after{content:"";position:absolute;left:-2%;right:0;top:56%;height:.1em;border-radius:9px;background:#d2182f;transform:rotate(-3deg);transform-origin:0 50%}
 .misca .taiat::after{animation:taie .5s .9s cubic-bezier(.7,0,.2,1) both}@keyframes taie{from{transform:rotate(-3deg) scaleX(0)}}
@@ -111,7 +114,7 @@ form .bifa{display:flex;gap:12px;align-items:center;font-weight:500;min-height:4
   .erou{grid-template-columns:1fr;min-height:0}.erou>div{padding:36px var(--g) 36px;gap:22px}.cadru{aspect-ratio:1}
   .furt>img{height:auto;aspect-ratio:4/5;object-position:48% 40%}
   .furt>div{grid-template-columns:1fr;padding:32px var(--g) 56px}
-  .filme article,.intreb,.poveste,.proces,footer{grid-template-columns:1fr}.intreb .st{position:static}.filme video{width:100%;height:auto}
+  .filme article,.filme .invers,.intreb,.poveste,.proces,footer{grid-template-columns:1fr}.intreb .st{position:static}.filme video{width:100%;height:auto}.invers video{order:0}
   .cifre{grid-template-columns:1fr 1fr}
 }
 @media(max-width:480px){.info{padding-right:14px}.info h3{font-size:21px}.info p{font-size:15.5px}.cumpara .buton{width:100%}.contact{grid-template-columns:1fr}}
