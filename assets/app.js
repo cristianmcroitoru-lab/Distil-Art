@@ -70,6 +70,10 @@
     $('inchide').focus();
   });
 
+  const meniu = deschis => { $('nav').classList.toggle('deschis', deschis); $('meniu').setAttribute('aria-expanded', deschis); };
+  $('meniu').addEventListener('click', () => meniu(!$('nav').classList.contains('deschis')));
+  $('nav').addEventListener('click', () => meniu(false));
+
   if (!citeste('distilart-18')) $('varsta').showModal();
   $('varsta').addEventListener('cancel', e => e.preventDefault());
   // La a doua apăsare pe Escape, Chrome închide fereastra fără „cancel”.

@@ -7,6 +7,7 @@ Este un site static, fără pași de build: deschide `index.html` în browser.
 - `index.html`: textele și structura paginii
 - `assets/produse.js`: produsele și prețurile
 - `assets/app.js`: coșul, formularul și verificarea vârstei
+- `assets/animatii.js`: animațiile și povestea fabricației
 - `assets/style.css`: aspectul
 - `assets/poze/`: fotografiile pregătite pentru site; originalele și sursele lor sunt în `assets/poze-originale/`
 
