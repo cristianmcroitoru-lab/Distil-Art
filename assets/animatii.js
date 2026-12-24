@@ -5,7 +5,7 @@ if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
   document.documentElement.classList.add('misca');
 
   // Apariții la derulare
-  const apar = toate('#lista article, .cap, .intreb dt, .intreb dd, .furt>div>*, .poveste>*, .cifre p, .contact>*');
+  const apar = toate('#lista article, .cap, .intreb dt, .intreb dd, .furt>div>*, .filme article>*, .poveste>*, .cifre p, .contact>*');
   const vede = new IntersectionObserver(intrari => {
     for (const { target, isIntersecting } of intrari) {
       if (!isIntersecting) continue;

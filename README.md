@@ -10,6 +10,7 @@ Este un site static, fără pași de build: deschide `index.html` în browser.
 - `assets/animatii.js`: animațiile și povestea fabricației
 - `assets/style.css`: aspectul
 - `assets/poze/`: fotografiile pregătite pentru site; originalele și sursele lor sunt în `assets/poze-originale/`
+- `assets/video/`: videourile comprimate pentru site; variantele la calitate mai mare sunt în `video/`
 
 Fotografiile au nevoie de acordul autorilor înainte de publicare.
 
